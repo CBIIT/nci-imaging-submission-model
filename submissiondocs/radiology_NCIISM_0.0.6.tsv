@@ -1,0 +1,2 @@
+type	radiology_id	is_phantom	modality	body_part_examined	study_description	patient_age_at_imaging	series_description	manufacturer	manufacturer_model_name	pixel_spacing_row	slice_thickness	software_versions
+radiology												
